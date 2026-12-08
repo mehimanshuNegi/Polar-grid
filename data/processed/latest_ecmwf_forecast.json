@@ -4,8 +4,8 @@
   "model": "ECMWF IFS (0.25\u00b0)",
   "mode": "live",
   "is_live": true,
-  "updated_at": "08 Dec 2026, 04:52 UTC",
-  "fetched_at": "08 Dec 2026, 04:52 UTC",
+  "updated_at": "08 Dec 2026, 17:55 UTC",
+  "fetched_at": "08 Dec 2026, 17:55 UTC",
   "forecast_updated_at": "08 Dec 2026, 00:00 UTC",
   "cache_age_seconds": 0,
   "latitude": -67.6027,
@@ -14,216 +14,216 @@
   "points": [
     {
       "timestamp": "2026-12-08T00:00",
-      "temperature_celsius": -0.6,
-      "wind_speed_ms": 20.37,
+      "temperature_celsius": -1.0,
+      "wind_speed_ms": 20.86,
       "wind_direction_deg": 134.0,
-      "solar_radiation_wm2": 43.0,
-      "direct_radiation_wm2": 14.3,
-      "diffuse_radiation_wm2": 40.6
+      "solar_radiation_wm2": 42.0,
+      "direct_radiation_wm2": 13.1,
+      "diffuse_radiation_wm2": 39.8
     },
     {
       "timestamp": "2026-12-08T01:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 19.94,
+      "temperature_celsius": -0.8,
+      "wind_speed_ms": 20.29,
       "wind_direction_deg": 135.0,
-      "solar_radiation_wm2": 73.0,
-      "direct_radiation_wm2": 29.4,
-      "diffuse_radiation_wm2": 65.7
+      "solar_radiation_wm2": 68.0,
+      "direct_radiation_wm2": 23.9,
+      "diffuse_radiation_wm2": 62.0
     },
     {
       "timestamp": "2026-12-08T02:00",
-      "temperature_celsius": -0.1,
-      "wind_speed_ms": 19.52,
+      "temperature_celsius": -0.7,
+      "wind_speed_ms": 19.24,
       "wind_direction_deg": 136.0,
-      "solar_radiation_wm2": 112.0,
-      "direct_radiation_wm2": 46.9,
-      "diffuse_radiation_wm2": 96.0
+      "solar_radiation_wm2": 103.0,
+      "direct_radiation_wm2": 37.3,
+      "diffuse_radiation_wm2": 90.3
     },
     {
       "timestamp": "2026-12-08T03:00",
-      "temperature_celsius": 0.2,
-      "wind_speed_ms": 19.03,
-      "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 149.0,
-      "direct_radiation_wm2": 55.3,
-      "diffuse_radiation_wm2": 125.1
+      "temperature_celsius": -0.4,
+      "wind_speed_ms": 18.67,
+      "wind_direction_deg": 136.0,
+      "solar_radiation_wm2": 140.0,
+      "direct_radiation_wm2": 46.7,
+      "diffuse_radiation_wm2": 119.8
     },
     {
       "timestamp": "2026-12-08T04:00",
-      "temperature_celsius": 0.5,
-      "wind_speed_ms": 18.6,
+      "temperature_celsius": -0.1,
+      "wind_speed_ms": 18.68,
       "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 188.0,
-      "direct_radiation_wm2": 62.0,
-      "diffuse_radiation_wm2": 155.8
+      "solar_radiation_wm2": 183.0,
+      "direct_radiation_wm2": 57.6,
+      "diffuse_radiation_wm2": 153.2
     },
     {
       "timestamp": "2026-12-08T05:00",
-      "temperature_celsius": 0.7,
-      "wind_speed_ms": 18.25,
-      "wind_direction_deg": 136.0,
-      "solar_radiation_wm2": 239.0,
-      "direct_radiation_wm2": 79.0,
-      "diffuse_radiation_wm2": 192.1
+      "temperature_celsius": 0.4,
+      "wind_speed_ms": 19.03,
+      "wind_direction_deg": 137.0,
+      "solar_radiation_wm2": 242.0,
+      "direct_radiation_wm2": 81.8,
+      "diffuse_radiation_wm2": 193.4
     },
     {
       "timestamp": "2026-12-08T06:00",
-      "temperature_celsius": 0.9,
-      "wind_speed_ms": 18.24,
-      "wind_direction_deg": 135.0,
-      "solar_radiation_wm2": 319.0,
-      "direct_radiation_wm2": 130.7,
-      "diffuse_radiation_wm2": 233.7
+      "temperature_celsius": 0.7,
+      "wind_speed_ms": 19.31,
+      "wind_direction_deg": 137.0,
+      "solar_radiation_wm2": 333.0,
+      "direct_radiation_wm2": 147.6,
+      "diffuse_radiation_wm2": 236.6
     },
     {
       "timestamp": "2026-12-08T07:00",
-      "temperature_celsius": 1.2,
-      "wind_speed_ms": 18.88,
-      "wind_direction_deg": 136.0,
-      "solar_radiation_wm2": 412.0,
-      "direct_radiation_wm2": 220.6,
-      "diffuse_radiation_wm2": 259.3
+      "temperature_celsius": 0.9,
+      "wind_speed_ms": 19.46,
+      "wind_direction_deg": 137.0,
+      "solar_radiation_wm2": 441.0,
+      "direct_radiation_wm2": 265.0,
+      "diffuse_radiation_wm2": 257.6
     },
     {
       "timestamp": "2026-12-08T08:00",
-      "temperature_celsius": 1.4,
-      "wind_speed_ms": 19.81,
+      "temperature_celsius": 1.1,
+      "wind_speed_ms": 19.67,
       "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 478.0,
-      "direct_radiation_wm2": 305.6,
-      "diffuse_radiation_wm2": 261.5
+      "solar_radiation_wm2": 526.0,
+      "direct_radiation_wm2": 390.0,
+      "diffuse_radiation_wm2": 249.7
     },
     {
       "timestamp": "2026-12-08T09:00",
-      "temperature_celsius": 1.6,
-      "wind_speed_ms": 20.17,
-      "wind_direction_deg": 138.0,
-      "solar_radiation_wm2": 501.0,
-      "direct_radiation_wm2": 355.8,
-      "diffuse_radiation_wm2": 251.7
+      "temperature_celsius": 1.1,
+      "wind_speed_ms": 19.73,
+      "wind_direction_deg": 136.0,
+      "solar_radiation_wm2": 578.0,
+      "direct_radiation_wm2": 502.7,
+      "diffuse_radiation_wm2": 225.7
     },
     {
       "timestamp": "2026-12-08T10:00",
-      "temperature_celsius": 1.5,
-      "wind_speed_ms": 19.61,
-      "wind_direction_deg": 138.0,
-      "solar_radiation_wm2": 488.0,
-      "direct_radiation_wm2": 377.3,
-      "diffuse_radiation_wm2": 235.3
+      "temperature_celsius": 1.1,
+      "wind_speed_ms": 19.73,
+      "wind_direction_deg": 136.0,
+      "solar_radiation_wm2": 594.0,
+      "direct_radiation_wm2": 592.8,
+      "diffuse_radiation_wm2": 196.9
     },
     {
       "timestamp": "2026-12-08T11:00",
-      "temperature_celsius": 1.4,
-      "wind_speed_ms": 18.61,
-      "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 435.0,
-      "direct_radiation_wm2": 352.0,
-      "diffuse_radiation_wm2": 217.7
+      "temperature_celsius": 0.9,
+      "wind_speed_ms": 19.66,
+      "wind_direction_deg": 136.0,
+      "solar_radiation_wm2": 544.0,
+      "direct_radiation_wm2": 585.1,
+      "diffuse_radiation_wm2": 182.7
     },
     {
       "timestamp": "2026-12-08T12:00",
-      "temperature_celsius": 1.3,
-      "wind_speed_ms": 17.62,
-      "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 343.0,
-      "direct_radiation_wm2": 266.1,
-      "diffuse_radiation_wm2": 197.3
+      "temperature_celsius": 0.8,
+      "wind_speed_ms": 19.45,
+      "wind_direction_deg": 136.0,
+      "solar_radiation_wm2": 419.0,
+      "direct_radiation_wm2": 429.5,
+      "diffuse_radiation_wm2": 183.9
     },
     {
       "timestamp": "2026-12-08T13:00",
-      "temperature_celsius": 1.2,
-      "wind_speed_ms": 16.84,
-      "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 238.0,
-      "direct_radiation_wm2": 159.7,
-      "diffuse_radiation_wm2": 163.9
+      "temperature_celsius": 0.8,
+      "wind_speed_ms": 19.09,
+      "wind_direction_deg": 135.0,
+      "solar_radiation_wm2": 271.0,
+      "direct_radiation_wm2": 222.5,
+      "diffuse_radiation_wm2": 167.7
     },
     {
       "timestamp": "2026-12-08T14:00",
-      "temperature_celsius": 1.1,
-      "wind_speed_ms": 16.13,
-      "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 152.0,
-      "direct_radiation_wm2": 84.8,
-      "diffuse_radiation_wm2": 120.3
+      "temperature_celsius": 0.8,
+      "wind_speed_ms": 18.6,
+      "wind_direction_deg": 135.0,
+      "solar_radiation_wm2": 158.0,
+      "direct_radiation_wm2": 94.0,
+      "diffuse_radiation_wm2": 122.8
     },
     {
       "timestamp": "2026-12-08T15:00",
-      "temperature_celsius": 1.0,
-      "wind_speed_ms": 15.56,
-      "wind_direction_deg": 136.0,
-      "solar_radiation_wm2": 93.0,
-      "direct_radiation_wm2": 43.9,
-      "diffuse_radiation_wm2": 80.6
+      "temperature_celsius": 0.8,
+      "wind_speed_ms": 18.1,
+      "wind_direction_deg": 135.0,
+      "solar_radiation_wm2": 82.0,
+      "direct_radiation_wm2": 30.8,
+      "diffuse_radiation_wm2": 73.3
     },
     {
       "timestamp": "2026-12-08T16:00",
       "temperature_celsius": 0.9,
-      "wind_speed_ms": 15.15,
-      "wind_direction_deg": 132.0,
-      "solar_radiation_wm2": 50.0,
-      "direct_radiation_wm2": 16.0,
-      "diffuse_radiation_wm2": 46.9
+      "wind_speed_ms": 17.62,
+      "wind_direction_deg": 133.0,
+      "solar_radiation_wm2": 35.0,
+      "direct_radiation_wm2": 4.2,
+      "diffuse_radiation_wm2": 34.2
     },
     {
       "timestamp": "2026-12-08T17:00",
       "temperature_celsius": 0.9,
-      "wind_speed_ms": 15.02,
-      "wind_direction_deg": 128.0,
-      "solar_radiation_wm2": 23.0,
-      "direct_radiation_wm2": 0.7,
-      "diffuse_radiation_wm2": 22.9
+      "wind_speed_ms": 17.15,
+      "wind_direction_deg": 131.0,
+      "solar_radiation_wm2": 17.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 17.0
     },
     {
       "timestamp": "2026-12-08T18:00",
       "temperature_celsius": 0.9,
-      "wind_speed_ms": 14.84,
-      "wind_direction_deg": 125.0,
-      "solar_radiation_wm2": 7.0,
-      "direct_radiation_wm2": 0.0,
-      "diffuse_radiation_wm2": 7.0
+      "wind_speed_ms": 16.62,
+      "wind_direction_deg": 130.0,
+      "solar_radiation_wm2": 16.0,
+      "direct_radiation_wm2": 2.8,
+      "diffuse_radiation_wm2": 15.8
     },
     {
       "timestamp": "2026-12-08T19:00",
       "temperature_celsius": 0.8,
-      "wind_speed_ms": 14.4,
-      "wind_direction_deg": 126.0,
-      "solar_radiation_wm2": 1.0,
-      "direct_radiation_wm2": 0.0,
-      "diffuse_radiation_wm2": 1.0
+      "wind_speed_ms": 15.84,
+      "wind_direction_deg": 130.0,
+      "solar_radiation_wm2": 10.0,
+      "direct_radiation_wm2": 19.7,
+      "diffuse_radiation_wm2": 9.0
     },
     {
       "timestamp": "2026-12-08T20:00",
-      "temperature_celsius": 0.8,
-      "wind_speed_ms": 13.98,
-      "wind_direction_deg": 127.0,
-      "solar_radiation_wm2": 0.0,
-      "direct_radiation_wm2": 0.0,
-      "diffuse_radiation_wm2": 0.0
-    },
-    {
-      "timestamp": "2026-12-08T21:00",
       "temperature_celsius": 0.7,
-      "wind_speed_ms": 13.78,
+      "wind_speed_ms": 15.11,
       "wind_direction_deg": 130.0,
       "solar_radiation_wm2": 1.0,
       "direct_radiation_wm2": 0.0,
       "diffuse_radiation_wm2": 1.0
     },
     {
+      "timestamp": "2026-12-08T21:00",
+      "temperature_celsius": 0.6,
+      "wind_speed_ms": 14.52,
+      "wind_direction_deg": 131.0,
+      "solar_radiation_wm2": 7.0,
+      "direct_radiation_wm2": 18.3,
+      "diffuse_radiation_wm2": 6.0
+    },
+    {
       "timestamp": "2026-12-08T22:00",
       "temperature_celsius": 0.8,
-      "wind_speed_ms": 14.17,
+      "wind_speed_ms": 14.3,
       "wind_direction_deg": 132.0,
-      "solar_radiation_wm2": 6.0,
-      "direct_radiation_wm2": 0.0,
-      "diffuse_radiation_wm2": 6.0
+      "solar_radiation_wm2": 15.0,
+      "direct_radiation_wm2": 12.8,
+      "diffuse_radiation_wm2": 14.3
     },
     {
       "timestamp": "2026-12-08T23:00",
       "temperature_celsius": 1.0,
-      "wind_speed_ms": 14.79,
-      "wind_direction_deg": 133.0,
+      "wind_speed_ms": 14.23,
+      "wind_direction_deg": 132.0,
       "solar_radiation_wm2": 23.0,
       "direct_radiation_wm2": 3.8,
       "diffuse_radiation_wm2": 22.6
@@ -231,619 +231,619 @@
     {
       "timestamp": "2026-12-09T00:00",
       "temperature_celsius": 1.1,
-      "wind_speed_ms": 15.21,
-      "wind_direction_deg": 133.0,
-      "solar_radiation_wm2": 50.0,
-      "direct_radiation_wm2": 24.0,
-      "diffuse_radiation_wm2": 46.0
+      "wind_speed_ms": 14.38,
+      "wind_direction_deg": 132.0,
+      "solar_radiation_wm2": 42.0,
+      "direct_radiation_wm2": 12.9,
+      "diffuse_radiation_wm2": 39.8
     },
     {
       "timestamp": "2026-12-09T01:00",
       "temperature_celsius": 1.1,
-      "wind_speed_ms": 15.39,
-      "wind_direction_deg": 131.0,
-      "solar_radiation_wm2": 90.0,
-      "direct_radiation_wm2": 53.4,
-      "diffuse_radiation_wm2": 76.6
+      "wind_speed_ms": 14.99,
+      "wind_direction_deg": 129.0,
+      "solar_radiation_wm2": 82.0,
+      "direct_radiation_wm2": 40.9,
+      "diffuse_radiation_wm2": 71.7
     },
     {
       "timestamp": "2026-12-09T02:00",
-      "temperature_celsius": 1.1,
-      "wind_speed_ms": 15.44,
-      "wind_direction_deg": 127.0,
-      "solar_radiation_wm2": 140.0,
-      "direct_radiation_wm2": 85.5,
-      "diffuse_radiation_wm2": 110.8
+      "temperature_celsius": 1.0,
+      "wind_speed_ms": 15.82,
+      "wind_direction_deg": 126.0,
+      "solar_radiation_wm2": 133.0,
+      "direct_radiation_wm2": 74.5,
+      "diffuse_radiation_wm2": 107.6
     },
     {
       "timestamp": "2026-12-09T03:00",
-      "temperature_celsius": 1.1,
-      "wind_speed_ms": 15.48,
+      "temperature_celsius": 1.0,
+      "wind_speed_ms": 16.2,
       "wind_direction_deg": 123.0,
-      "solar_radiation_wm2": 197.0,
-      "direct_radiation_wm2": 116.8,
-      "diffuse_radiation_wm2": 146.5
+      "solar_radiation_wm2": 180.0,
+      "direct_radiation_wm2": 91.8,
+      "diffuse_radiation_wm2": 140.3
     },
     {
       "timestamp": "2026-12-09T04:00",
-      "temperature_celsius": 1.2,
-      "wind_speed_ms": 15.5,
+      "temperature_celsius": 1.0,
+      "wind_speed_ms": 15.76,
       "wind_direction_deg": 120.0,
-      "solar_radiation_wm2": 256.0,
-      "direct_radiation_wm2": 143.7,
-      "diffuse_radiation_wm2": 181.4
+      "solar_radiation_wm2": 225.0,
+      "direct_radiation_wm2": 101.4,
+      "diffuse_radiation_wm2": 172.4
     },
     {
       "timestamp": "2026-12-09T05:00",
-      "temperature_celsius": 1.3,
-      "wind_speed_ms": 15.44,
-      "wind_direction_deg": 118.0,
-      "solar_radiation_wm2": 312.0,
-      "direct_radiation_wm2": 165.4,
-      "diffuse_radiation_wm2": 213.7
+      "temperature_celsius": 1.1,
+      "wind_speed_ms": 14.89,
+      "wind_direction_deg": 116.0,
+      "solar_radiation_wm2": 269.0,
+      "direct_radiation_wm2": 109.9,
+      "diffuse_radiation_wm2": 203.7
     },
     {
       "timestamp": "2026-12-09T06:00",
-      "temperature_celsius": 1.3,
-      "wind_speed_ms": 14.81,
-      "wind_direction_deg": 114.0,
-      "solar_radiation_wm2": 360.0,
-      "direct_radiation_wm2": 182.5,
-      "diffuse_radiation_wm2": 240.7
+      "temperature_celsius": 1.1,
+      "wind_speed_ms": 14.02,
+      "wind_direction_deg": 111.0,
+      "solar_radiation_wm2": 317.0,
+      "direct_radiation_wm2": 127.8,
+      "diffuse_radiation_wm2": 233.5
     },
     {
       "timestamp": "2026-12-09T07:00",
-      "temperature_celsius": 1.0,
-      "wind_speed_ms": 13.32,
-      "wind_direction_deg": 106.0,
-      "solar_radiation_wm2": 395.0,
-      "direct_radiation_wm2": 195.5,
-      "diffuse_radiation_wm2": 259.5
+      "temperature_celsius": 0.9,
+      "wind_speed_ms": 13.17,
+      "wind_direction_deg": 104.0,
+      "solar_radiation_wm2": 361.0,
+      "direct_radiation_wm2": 151.6,
+      "diffuse_radiation_wm2": 255.9
     },
     {
       "timestamp": "2026-12-09T08:00",
       "temperature_celsius": 0.7,
-      "wind_speed_ms": 11.72,
-      "wind_direction_deg": 93.0,
-      "solar_radiation_wm2": 405.0,
-      "direct_radiation_wm2": 193.9,
-      "diffuse_radiation_wm2": 267.4
+      "wind_speed_ms": 12.45,
+      "wind_direction_deg": 95.0,
+      "solar_radiation_wm2": 386.0,
+      "direct_radiation_wm2": 169.3,
+      "diffuse_radiation_wm2": 265.9
     },
     {
       "timestamp": "2026-12-09T09:00",
-      "temperature_celsius": 0.4,
-      "wind_speed_ms": 10.79,
-      "wind_direction_deg": 83.0,
-      "solar_radiation_wm2": 380.0,
-      "direct_radiation_wm2": 167.9,
-      "diffuse_radiation_wm2": 262.1
+      "temperature_celsius": 0.5,
+      "wind_speed_ms": 11.91,
+      "wind_direction_deg": 88.0,
+      "solar_radiation_wm2": 388.0,
+      "direct_radiation_wm2": 178.1,
+      "diffuse_radiation_wm2": 262.9
     },
     {
       "timestamp": "2026-12-09T10:00",
-      "temperature_celsius": 0.3,
-      "wind_speed_ms": 10.39,
-      "wind_direction_deg": 79.0,
-      "solar_radiation_wm2": 331.0,
-      "direct_radiation_wm2": 132.1,
-      "diffuse_radiation_wm2": 242.3
+      "temperature_celsius": 0.5,
+      "wind_speed_ms": 11.24,
+      "wind_direction_deg": 85.0,
+      "solar_radiation_wm2": 370.0,
+      "direct_radiation_wm2": 181.0,
+      "diffuse_radiation_wm2": 248.5
     },
     {
       "timestamp": "2026-12-09T11:00",
-      "temperature_celsius": 0.2,
-      "wind_speed_ms": 10.04,
-      "wind_direction_deg": 80.0,
-      "solar_radiation_wm2": 282.0,
-      "direct_radiation_wm2": 110.0,
-      "diffuse_radiation_wm2": 213.9
+      "temperature_celsius": 0.5,
+      "wind_speed_ms": 10.54,
+      "wind_direction_deg": 85.0,
+      "solar_radiation_wm2": 331.0,
+      "direct_radiation_wm2": 171.9,
+      "diffuse_radiation_wm2": 224.6
     },
     {
       "timestamp": "2026-12-09T12:00",
-      "temperature_celsius": 0.1,
-      "wind_speed_ms": 9.42,
-      "wind_direction_deg": 81.0,
-      "solar_radiation_wm2": 242.0,
-      "direct_radiation_wm2": 104.8,
-      "diffuse_radiation_wm2": 184.5
+      "temperature_celsius": 0.4,
+      "wind_speed_ms": 9.64,
+      "wind_direction_deg": 85.0,
+      "solar_radiation_wm2": 275.0,
+      "direct_radiation_wm2": 148.4,
+      "diffuse_radiation_wm2": 193.5
     },
     {
       "timestamp": "2026-12-09T13:00",
-      "temperature_celsius": -0.1,
-      "wind_speed_ms": 8.49,
-      "wind_direction_deg": 78.0,
-      "solar_radiation_wm2": 204.0,
-      "direct_radiation_wm2": 105.1,
-      "diffuse_radiation_wm2": 155.0
+      "temperature_celsius": 0.1,
+      "wind_speed_ms": 8.68,
+      "wind_direction_deg": 82.0,
+      "solar_radiation_wm2": 211.0,
+      "direct_radiation_wm2": 115.0,
+      "diffuse_radiation_wm2": 157.4
     },
     {
       "timestamp": "2026-12-09T14:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 7.4,
-      "wind_direction_deg": 74.0,
-      "solar_radiation_wm2": 158.0,
-      "direct_radiation_wm2": 92.7,
-      "diffuse_radiation_wm2": 123.1
+      "temperature_celsius": -0.1,
+      "wind_speed_ms": 7.57,
+      "wind_direction_deg": 78.0,
+      "solar_radiation_wm2": 152.0,
+      "direct_radiation_wm2": 83.6,
+      "diffuse_radiation_wm2": 120.5
     },
     {
       "timestamp": "2026-12-09T15:00",
-      "temperature_celsius": -0.7,
-      "wind_speed_ms": 6.33,
-      "wind_direction_deg": 69.0,
-      "solar_radiation_wm2": 96.0,
-      "direct_radiation_wm2": 47.2,
-      "diffuse_radiation_wm2": 82.6
+      "temperature_celsius": -0.4,
+      "wind_speed_ms": 6.68,
+      "wind_direction_deg": 73.0,
+      "solar_radiation_wm2": 105.0,
+      "direct_radiation_wm2": 60.5,
+      "diffuse_radiation_wm2": 87.8
     },
     {
       "timestamp": "2026-12-09T16:00",
-      "temperature_celsius": -0.8,
-      "wind_speed_ms": 5.19,
-      "wind_direction_deg": 62.0,
-      "solar_radiation_wm2": 48.0,
-      "direct_radiation_wm2": 13.6,
-      "diffuse_radiation_wm2": 45.3
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 5.79,
+      "wind_direction_deg": 69.0,
+      "solar_radiation_wm2": 66.0,
+      "direct_radiation_wm2": 38.0,
+      "diffuse_radiation_wm2": 58.5
     },
     {
       "timestamp": "2026-12-09T17:00",
-      "temperature_celsius": -0.8,
-      "wind_speed_ms": 3.94,
-      "wind_direction_deg": 54.0,
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 5.05,
+      "wind_direction_deg": 63.0,
       "solar_radiation_wm2": 34.0,
       "direct_radiation_wm2": 13.7,
       "diffuse_radiation_wm2": 32.3
     },
     {
       "timestamp": "2026-12-09T18:00",
-      "temperature_celsius": -0.8,
-      "wind_speed_ms": 3.34,
-      "wind_direction_deg": 51.0,
-      "solar_radiation_wm2": 39.0,
-      "direct_radiation_wm2": 153.1,
-      "diffuse_radiation_wm2": 29.3
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 4.53,
+      "wind_direction_deg": 59.0,
+      "solar_radiation_wm2": 11.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 11.0
     },
     {
       "timestamp": "2026-12-09T19:00",
       "temperature_celsius": -0.6,
-      "wind_speed_ms": 3.67,
-      "wind_direction_deg": 64.0,
-      "solar_radiation_wm2": 27.0,
-      "direct_radiation_wm2": 138.9,
-      "diffuse_radiation_wm2": 19.7
+      "wind_speed_ms": 4.39,
+      "wind_direction_deg": 60.0,
+      "solar_radiation_wm2": 1.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 1.0
     },
     {
       "timestamp": "2026-12-09T20:00",
-      "temperature_celsius": -0.3,
-      "wind_speed_ms": 4.73,
-      "wind_direction_deg": 77.0,
-      "solar_radiation_wm2": 3.0,
-      "direct_radiation_wm2": 5.1,
-      "diffuse_radiation_wm2": 2.7
+      "temperature_celsius": -0.6,
+      "wind_speed_ms": 4.43,
+      "wind_direction_deg": 65.0,
+      "solar_radiation_wm2": 0.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 0.0
     },
     {
       "timestamp": "2026-12-09T21:00",
-      "temperature_celsius": -0.2,
-      "wind_speed_ms": 5.45,
-      "wind_direction_deg": 83.0,
-      "solar_radiation_wm2": 17.0,
-      "direct_radiation_wm2": 83.9,
-      "diffuse_radiation_wm2": 12.6
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 4.62,
+      "wind_direction_deg": 72.0,
+      "solar_radiation_wm2": 1.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 1.0
     },
     {
       "timestamp": "2026-12-09T22:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 4.87,
-      "wind_direction_deg": 81.0,
-      "solar_radiation_wm2": 31.0,
-      "direct_radiation_wm2": 159.8,
-      "diffuse_radiation_wm2": 22.6
+      "temperature_celsius": -0.3,
+      "wind_speed_ms": 4.93,
+      "wind_direction_deg": 84.0,
+      "solar_radiation_wm2": 10.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 10.0
     },
     {
       "timestamp": "2026-12-09T23:00",
-      "temperature_celsius": -0.7,
-      "wind_speed_ms": 3.86,
-      "wind_direction_deg": 73.0,
+      "temperature_celsius": 0.0,
+      "wind_speed_ms": 5.62,
+      "wind_direction_deg": 95.0,
       "solar_radiation_wm2": 34.0,
       "direct_radiation_wm2": 28.2,
       "diffuse_radiation_wm2": 31.2
     },
     {
       "timestamp": "2026-12-10T00:00",
-      "temperature_celsius": -0.9,
-      "wind_speed_ms": 3.36,
-      "wind_direction_deg": 67.0,
-      "solar_radiation_wm2": 54.0,
-      "direct_radiation_wm2": 30.6,
-      "diffuse_radiation_wm2": 48.8
+      "temperature_celsius": 0.3,
+      "wind_speed_ms": 6.24,
+      "wind_direction_deg": 102.0,
+      "solar_radiation_wm2": 68.0,
+      "direct_radiation_wm2": 62.7,
+      "diffuse_radiation_wm2": 57.4
     },
     {
       "timestamp": "2026-12-10T01:00",
-      "temperature_celsius": -0.5,
-      "wind_speed_ms": 3.76,
-      "wind_direction_deg": 73.0,
-      "solar_radiation_wm2": 107.0,
-      "direct_radiation_wm2": 85.8,
-      "diffuse_radiation_wm2": 85.4
+      "temperature_celsius": 0.5,
+      "wind_speed_ms": 6.53,
+      "wind_direction_deg": 105.0,
+      "solar_radiation_wm2": 112.0,
+      "direct_radiation_wm2": 97.2,
+      "diffuse_radiation_wm2": 87.6
     },
     {
       "timestamp": "2026-12-10T02:00",
-      "temperature_celsius": 0.1,
-      "wind_speed_ms": 4.74,
-      "wind_direction_deg": 83.0,
-      "solar_radiation_wm2": 182.0,
-      "direct_radiation_wm2": 168.9,
-      "diffuse_radiation_wm2": 124.3
+      "temperature_celsius": 0.7,
+      "wind_speed_ms": 6.58,
+      "wind_direction_deg": 107.0,
+      "solar_radiation_wm2": 170.0,
+      "direct_radiation_wm2": 141.9,
+      "diffuse_radiation_wm2": 121.5
     },
     {
       "timestamp": "2026-12-10T03:00",
-      "temperature_celsius": 0.5,
-      "wind_speed_ms": 5.52,
-      "wind_direction_deg": 85.0,
-      "solar_radiation_wm2": 260.0,
-      "direct_radiation_wm2": 237.0,
-      "diffuse_radiation_wm2": 157.3
+      "temperature_celsius": 0.7,
+      "wind_speed_ms": 6.43,
+      "wind_direction_deg": 105.0,
+      "solar_radiation_wm2": 251.0,
+      "direct_radiation_wm2": 217.2,
+      "diffuse_radiation_wm2": 156.9
     },
     {
       "timestamp": "2026-12-10T04:00",
-      "temperature_celsius": 0.5,
-      "wind_speed_ms": 6.07,
-      "wind_direction_deg": 81.0,
-      "solar_radiation_wm2": 348.0,
-      "direct_radiation_wm2": 313.6,
-      "diffuse_radiation_wm2": 185.1
+      "temperature_celsius": 0.7,
+      "wind_speed_ms": 6.38,
+      "wind_direction_deg": 99.0,
+      "solar_radiation_wm2": 350.0,
+      "direct_radiation_wm2": 317.9,
+      "diffuse_radiation_wm2": 184.8
     },
     {
       "timestamp": "2026-12-10T05:00",
-      "temperature_celsius": 0.3,
+      "temperature_celsius": 0.6,
       "wind_speed_ms": 6.4,
-      "wind_direction_deg": 76.0,
-      "solar_radiation_wm2": 441.0,
-      "direct_radiation_wm2": 398.4,
-      "diffuse_radiation_wm2": 203.9
+      "wind_direction_deg": 90.0,
+      "solar_radiation_wm2": 453.0,
+      "direct_radiation_wm2": 424.2,
+      "diffuse_radiation_wm2": 200.5
     },
     {
       "timestamp": "2026-12-10T06:00",
-      "temperature_celsius": 0.1,
-      "wind_speed_ms": 6.14,
-      "wind_direction_deg": 71.0,
-      "solar_radiation_wm2": 538.0,
-      "direct_radiation_wm2": 502.7,
-      "diffuse_radiation_wm2": 208.9
+      "temperature_celsius": 0.3,
+      "wind_speed_ms": 5.97,
+      "wind_direction_deg": 81.0,
+      "solar_radiation_wm2": 552.0,
+      "direct_radiation_wm2": 532.2,
+      "diffuse_radiation_wm2": 203.5
     },
     {
       "timestamp": "2026-12-10T07:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 4.47,
-      "wind_direction_deg": 63.0,
-      "solar_radiation_wm2": 628.0,
-      "direct_radiation_wm2": 617.0,
-      "diffuse_radiation_wm2": 199.7
+      "temperature_celsius": -0.2,
+      "wind_speed_ms": 4.59,
+      "wind_direction_deg": 70.0,
+      "solar_radiation_wm2": 637.0,
+      "direct_radiation_wm2": 635.5,
+      "diffuse_radiation_wm2": 195.9
     },
     {
       "timestamp": "2026-12-10T08:00",
-      "temperature_celsius": -1.0,
-      "wind_speed_ms": 2.34,
-      "wind_direction_deg": 40.0,
+      "temperature_celsius": -0.9,
+      "wind_speed_ms": 3.11,
+      "wind_direction_deg": 45.0,
       "solar_radiation_wm2": 688.0,
       "direct_radiation_wm2": 706.4,
       "diffuse_radiation_wm2": 185.9
     },
     {
       "timestamp": "2026-12-10T09:00",
-      "temperature_celsius": -1.2,
-      "wind_speed_ms": 1.55,
-      "wind_direction_deg": 15.0,
-      "solar_radiation_wm2": 713.0,
-      "direct_radiation_wm2": 769.8,
-      "diffuse_radiation_wm2": 171.5
+      "temperature_celsius": -1.3,
+      "wind_speed_ms": 2.42,
+      "wind_direction_deg": 7.0,
+      "solar_radiation_wm2": 686.0,
+      "direct_radiation_wm2": 716.8,
+      "diffuse_radiation_wm2": 181.8
     },
     {
       "timestamp": "2026-12-10T10:00",
-      "temperature_celsius": -0.7,
-      "wind_speed_ms": 2.15,
-      "wind_direction_deg": 62.0,
-      "solar_radiation_wm2": 698.0,
-      "direct_radiation_wm2": 799.6,
-      "diffuse_radiation_wm2": 160.1
+      "temperature_celsius": -1.4,
+      "wind_speed_ms": 2.16,
+      "wind_direction_deg": 326.0,
+      "solar_radiation_wm2": 645.0,
+      "direct_radiation_wm2": 693.9,
+      "diffuse_radiation_wm2": 178.2
     },
     {
       "timestamp": "2026-12-10T11:00",
-      "temperature_celsius": 0.2,
-      "wind_speed_ms": 4.73,
-      "wind_direction_deg": 84.0,
-      "solar_radiation_wm2": 625.0,
-      "direct_radiation_wm2": 753.9,
-      "diffuse_radiation_wm2": 157.1
+      "temperature_celsius": -1.2,
+      "wind_speed_ms": 2.53,
+      "wind_direction_deg": 288.0,
+      "solar_radiation_wm2": 589.0,
+      "direct_radiation_wm2": 677.8,
+      "diffuse_radiation_wm2": 168.3
     },
     {
       "timestamp": "2026-12-10T12:00",
-      "temperature_celsius": 0.8,
-      "wind_speed_ms": 6.7,
-      "wind_direction_deg": 91.0,
-      "solar_radiation_wm2": 486.0,
-      "direct_radiation_wm2": 581.5,
-      "diffuse_radiation_wm2": 165.6
+      "temperature_celsius": -1.0,
+      "wind_speed_ms": 2.5,
+      "wind_direction_deg": 270.0,
+      "solar_radiation_wm2": 533.0,
+      "direct_radiation_wm2": 691.2,
+      "diffuse_radiation_wm2": 152.2
     },
     {
       "timestamp": "2026-12-10T13:00",
-      "temperature_celsius": 0.8,
-      "wind_speed_ms": 7.13,
-      "wind_direction_deg": 95.0,
-      "solar_radiation_wm2": 329.0,
-      "direct_radiation_wm2": 348.7,
-      "diffuse_radiation_wm2": 165.7
+      "temperature_celsius": -0.7,
+      "wind_speed_ms": 0.73,
+      "wind_direction_deg": 254.0,
+      "solar_radiation_wm2": 465.0,
+      "direct_radiation_wm2": 695.8,
+      "diffuse_radiation_wm2": 139.3
     },
     {
       "timestamp": "2026-12-10T14:00",
-      "temperature_celsius": 0.6,
-      "wind_speed_ms": 6.79,
-      "wind_direction_deg": 99.0,
-      "solar_radiation_wm2": 206.0,
-      "direct_radiation_wm2": 182.6,
-      "diffuse_radiation_wm2": 137.0
+      "temperature_celsius": -0.3,
+      "wind_speed_ms": 2.21,
+      "wind_direction_deg": 95.0,
+      "solar_radiation_wm2": 376.0,
+      "direct_radiation_wm2": 653.7,
+      "diffuse_radiation_wm2": 128.9
     },
     {
       "timestamp": "2026-12-10T15:00",
-      "temperature_celsius": 0.3,
-      "wind_speed_ms": 6.57,
-      "wind_direction_deg": 103.0,
-      "solar_radiation_wm2": 112.0,
-      "direct_radiation_wm2": 71.1,
-      "diffuse_radiation_wm2": 91.6
+      "temperature_celsius": -0.1,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 93.0,
+      "solar_radiation_wm2": 268.0,
+      "direct_radiation_wm2": 544.7,
+      "diffuse_radiation_wm2": 111.9
     },
     {
       "timestamp": "2026-12-10T16:00",
-      "temperature_celsius": 0.1,
-      "wind_speed_ms": 6.74,
-      "wind_direction_deg": 105.0,
-      "solar_radiation_wm2": 52.0,
-      "direct_radiation_wm2": 17.4,
-      "diffuse_radiation_wm2": 48.5
+      "temperature_celsius": -0.3,
+      "wind_speed_ms": 4.9,
+      "wind_direction_deg": 92.0,
+      "solar_radiation_wm2": 170.0,
+      "direct_radiation_wm2": 414.3,
+      "diffuse_radiation_wm2": 87.0
     },
     {
       "timestamp": "2026-12-10T17:00",
-      "temperature_celsius": -0.2,
-      "wind_speed_ms": 7.02,
-      "wind_direction_deg": 107.0,
-      "solar_radiation_wm2": 35.0,
-      "direct_radiation_wm2": 14.7,
-      "diffuse_radiation_wm2": 33.2
+      "temperature_celsius": -0.7,
+      "wind_speed_ms": 4.9,
+      "wind_direction_deg": 92.0,
+      "solar_radiation_wm2": 104.0,
+      "direct_radiation_wm2": 349.9,
+      "diffuse_radiation_wm2": 60.3
     },
     {
       "timestamp": "2026-12-10T18:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 7.4,
-      "wind_direction_deg": 109.0,
-      "solar_radiation_wm2": 39.0,
-      "direct_radiation_wm2": 142.7,
-      "diffuse_radiation_wm2": 29.7
+      "temperature_celsius": -1.0,
+      "wind_speed_ms": 4.7,
+      "wind_direction_deg": 92.0,
+      "solar_radiation_wm2": 66.0,
+      "direct_radiation_wm2": 376.9,
+      "diffuse_radiation_wm2": 41.4
     },
     {
       "timestamp": "2026-12-10T19:00",
-      "temperature_celsius": -0.7,
-      "wind_speed_ms": 7.98,
-      "wind_direction_deg": 112.0,
-      "solar_radiation_wm2": 28.0,
-      "direct_radiation_wm2": 156.9,
-      "diffuse_radiation_wm2": 19.8
+      "temperature_celsius": -1.2,
+      "wind_speed_ms": 4.6,
+      "wind_direction_deg": 91.0,
+      "solar_radiation_wm2": 32.0,
+      "direct_radiation_wm2": 96.4,
+      "diffuse_radiation_wm2": 27.0
     },
     {
       "timestamp": "2026-12-10T20:00",
-      "temperature_celsius": -1.0,
-      "wind_speed_ms": 8.59,
-      "wind_direction_deg": 115.0,
+      "temperature_celsius": -1.4,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 90.0,
       "solar_radiation_wm2": 3.0,
       "direct_radiation_wm2": 2.2,
       "diffuse_radiation_wm2": 2.9
     },
     {
       "timestamp": "2026-12-10T21:00",
-      "temperature_celsius": -1.2,
-      "wind_speed_ms": 9.12,
-      "wind_direction_deg": 117.0,
+      "temperature_celsius": -1.5,
+      "wind_speed_ms": 4.3,
+      "wind_direction_deg": 91.0,
       "solar_radiation_wm2": 19.0,
       "direct_radiation_wm2": 86.5,
       "diffuse_radiation_wm2": 14.5
     },
     {
       "timestamp": "2026-12-10T22:00",
-      "temperature_celsius": -1.3,
-      "wind_speed_ms": 9.4,
-      "wind_direction_deg": 119.0,
-      "solar_radiation_wm2": 36.0,
-      "direct_radiation_wm2": 217.8,
-      "diffuse_radiation_wm2": 24.6
+      "temperature_celsius": -1.5,
+      "wind_speed_ms": 4.75,
+      "wind_direction_deg": 98.0,
+      "solar_radiation_wm2": 39.0,
+      "direct_radiation_wm2": 253.7,
+      "diffuse_radiation_wm2": 25.7
     },
     {
       "timestamp": "2026-12-10T23:00",
-      "temperature_celsius": -1.3,
-      "wind_speed_ms": 9.52,
-      "wind_direction_deg": 122.0,
-      "solar_radiation_wm2": 46.0,
-      "direct_radiation_wm2": 76.6,
-      "diffuse_radiation_wm2": 38.4
+      "temperature_celsius": -1.5,
+      "wind_speed_ms": 5.6,
+      "wind_direction_deg": 106.0,
+      "solar_radiation_wm2": 58.0,
+      "direct_radiation_wm2": 148.4,
+      "diffuse_radiation_wm2": 43.2
     },
     {
       "timestamp": "2026-12-11T00:00",
-      "temperature_celsius": -1.2,
-      "wind_speed_ms": 9.49,
-      "wind_direction_deg": 123.0,
-      "solar_radiation_wm2": 68.0,
-      "direct_radiation_wm2": 62.0,
-      "diffuse_radiation_wm2": 57.5
+      "temperature_celsius": -1.4,
+      "wind_speed_ms": 6.26,
+      "wind_direction_deg": 110.0,
+      "solar_radiation_wm2": 92.0,
+      "direct_radiation_wm2": 144.5,
+      "diffuse_radiation_wm2": 67.5
     },
     {
       "timestamp": "2026-12-11T01:00",
-      "temperature_celsius": -1.0,
-      "wind_speed_ms": 9.38,
-      "wind_direction_deg": 121.0,
-      "solar_radiation_wm2": 110.0,
-      "direct_radiation_wm2": 92.0,
-      "diffuse_radiation_wm2": 86.8
+      "temperature_celsius": -1.3,
+      "wind_speed_ms": 6.69,
+      "wind_direction_deg": 112.0,
+      "solar_radiation_wm2": 151.0,
+      "direct_radiation_wm2": 208.8,
+      "diffuse_radiation_wm2": 98.4
     },
     {
       "timestamp": "2026-12-11T02:00",
-      "temperature_celsius": -0.8,
-      "wind_speed_ms": 9.04,
-      "wind_direction_deg": 119.0,
-      "solar_radiation_wm2": 170.0,
-      "direct_radiation_wm2": 141.3,
-      "diffuse_radiation_wm2": 121.6
+      "temperature_celsius": -1.2,
+      "wind_speed_ms": 6.91,
+      "wind_direction_deg": 112.0,
+      "solar_radiation_wm2": 231.0,
+      "direct_radiation_wm2": 300.1,
+      "diffuse_radiation_wm2": 128.3
     },
     {
       "timestamp": "2026-12-11T03:00",
-      "temperature_celsius": -0.6,
-      "wind_speed_ms": 8.63,
-      "wind_direction_deg": 117.0,
-      "solar_radiation_wm2": 242.0,
-      "direct_radiation_wm2": 197.5,
-      "diffuse_radiation_wm2": 156.3
+      "temperature_celsius": -1.1,
+      "wind_speed_ms": 6.95,
+      "wind_direction_deg": 113.0,
+      "solar_radiation_wm2": 325.0,
+      "direct_radiation_wm2": 398.7,
+      "diffuse_radiation_wm2": 152.1
     },
     {
       "timestamp": "2026-12-11T04:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 7.88,
-      "wind_direction_deg": 114.0,
-      "solar_radiation_wm2": 335.0,
-      "direct_radiation_wm2": 285.1,
-      "diffuse_radiation_wm2": 186.7
+      "temperature_celsius": -0.8,
+      "wind_speed_ms": 6.82,
+      "wind_direction_deg": 112.0,
+      "solar_radiation_wm2": 436.0,
+      "direct_radiation_wm2": 520.5,
+      "diffuse_radiation_wm2": 165.2
     },
     {
       "timestamp": "2026-12-11T05:00",
-      "temperature_celsius": -0.3,
-      "wind_speed_ms": 7.06,
-      "wind_direction_deg": 111.0,
-      "solar_radiation_wm2": 441.0,
-      "direct_radiation_wm2": 397.5,
-      "diffuse_radiation_wm2": 204.2
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 6.46,
+      "wind_direction_deg": 112.0,
+      "solar_radiation_wm2": 539.0,
+      "direct_radiation_wm2": 616.1,
+      "diffuse_radiation_wm2": 171.9
     },
     {
       "timestamp": "2026-12-11T06:00",
-      "temperature_celsius": -0.1,
-      "wind_speed_ms": 6.45,
-      "wind_direction_deg": 109.0,
-      "solar_radiation_wm2": 560.0,
-      "direct_radiation_wm2": 548.0,
-      "diffuse_radiation_wm2": 200.9
+      "temperature_celsius": -0.3,
+      "wind_speed_ms": 5.95,
+      "wind_direction_deg": 110.0,
+      "solar_radiation_wm2": 601.0,
+      "direct_radiation_wm2": 635.5,
+      "diffuse_radiation_wm2": 184.5
     },
     {
       "timestamp": "2026-12-11T07:00",
-      "temperature_celsius": 0.2,
-      "wind_speed_ms": 6.3,
-      "wind_direction_deg": 110.0,
-      "solar_radiation_wm2": 679.0,
-      "direct_radiation_wm2": 719.5,
-      "diffuse_radiation_wm2": 179.0
+      "temperature_celsius": -0.3,
+      "wind_speed_ms": 4.97,
+      "wind_direction_deg": 105.0,
+      "solar_radiation_wm2": 629.0,
+      "direct_radiation_wm2": 617.5,
+      "diffuse_radiation_wm2": 199.9
     },
     {
       "timestamp": "2026-12-11T08:00",
-      "temperature_celsius": 0.4,
-      "wind_speed_ms": 6.49,
-      "wind_direction_deg": 115.0,
-      "solar_radiation_wm2": 760.0,
-      "direct_radiation_wm2": 841.6,
-      "diffuse_radiation_wm2": 161.0
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 3.92,
+      "wind_direction_deg": 96.0,
+      "solar_radiation_wm2": 650.0,
+      "direct_radiation_wm2": 628.0,
+      "diffuse_radiation_wm2": 203.1
     },
     {
       "timestamp": "2026-12-11T09:00",
-      "temperature_celsius": 0.6,
-      "wind_speed_ms": 6.89,
-      "wind_direction_deg": 118.0,
-      "solar_radiation_wm2": 788.0,
-      "direct_radiation_wm2": 901.3,
-      "diffuse_radiation_wm2": 152.9
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 3.2,
+      "wind_direction_deg": 88.0,
+      "solar_radiation_wm2": 690.0,
+      "direct_radiation_wm2": 722.4,
+      "diffuse_radiation_wm2": 181.0
     },
     {
       "timestamp": "2026-12-11T10:00",
-      "temperature_celsius": 0.7,
-      "wind_speed_ms": 7.62,
-      "wind_direction_deg": 120.0,
-      "solar_radiation_wm2": 765.0,
-      "direct_radiation_wm2": 912.9,
-      "diffuse_radiation_wm2": 149.6
+      "temperature_celsius": -0.4,
+      "wind_speed_ms": 3.11,
+      "wind_direction_deg": 94.0,
+      "solar_radiation_wm2": 718.0,
+      "direct_radiation_wm2": 834.4,
+      "diffuse_radiation_wm2": 155.6
     },
     {
       "timestamp": "2026-12-11T11:00",
-      "temperature_celsius": 0.6,
-      "wind_speed_ms": 8.52,
-      "wind_direction_deg": 121.0,
+      "temperature_celsius": -0.1,
+      "wind_speed_ms": 3.42,
+      "wind_direction_deg": 105.0,
       "solar_radiation_wm2": 686.0,
       "direct_radiation_wm2": 865.8,
       "diffuse_radiation_wm2": 147.3
     },
     {
       "timestamp": "2026-12-11T12:00",
-      "temperature_celsius": 0.5,
-      "wind_speed_ms": 9.32,
-      "wind_direction_deg": 123.0,
-      "solar_radiation_wm2": 549.0,
-      "direct_radiation_wm2": 723.4,
-      "diffuse_radiation_wm2": 149.2
+      "temperature_celsius": 0.1,
+      "wind_speed_ms": 3.9,
+      "wind_direction_deg": 113.0,
+      "solar_radiation_wm2": 585.0,
+      "direct_radiation_wm2": 797.4,
+      "diffuse_radiation_wm2": 144.3
     },
     {
       "timestamp": "2026-12-11T13:00",
-      "temperature_celsius": 0.4,
-      "wind_speed_ms": 9.94,
-      "wind_direction_deg": 126.0,
-      "solar_radiation_wm2": 392.0,
-      "direct_radiation_wm2": 507.4,
-      "diffuse_radiation_wm2": 153.5
+      "temperature_celsius": 0.0,
+      "wind_speed_ms": 4.39,
+      "wind_direction_deg": 114.0,
+      "solar_radiation_wm2": 454.0,
+      "direct_radiation_wm2": 666.3,
+      "diffuse_radiation_wm2": 140.9
     },
     {
       "timestamp": "2026-12-11T14:00",
-      "temperature_celsius": 0.3,
-      "wind_speed_ms": 10.58,
-      "wind_direction_deg": 130.0,
-      "solar_radiation_wm2": 267.0,
-      "direct_radiation_wm2": 336.9,
-      "diffuse_radiation_wm2": 139.0
+      "temperature_celsius": -0.1,
+      "wind_speed_ms": 5.06,
+      "wind_direction_deg": 115.0,
+      "solar_radiation_wm2": 328.0,
+      "direct_radiation_wm2": 517.6,
+      "diffuse_radiation_wm2": 131.4
     },
     {
       "timestamp": "2026-12-11T15:00",
-      "temperature_celsius": 0.1,
-      "wind_speed_ms": 11.18,
-      "wind_direction_deg": 133.0,
-      "solar_radiation_wm2": 187.0,
-      "direct_radiation_wm2": 261.6,
-      "diffuse_radiation_wm2": 111.5
+      "temperature_celsius": -0.3,
+      "wind_speed_ms": 5.81,
+      "wind_direction_deg": 117.0,
+      "solar_radiation_wm2": 224.0,
+      "direct_radiation_wm2": 389.5,
+      "diffuse_radiation_wm2": 111.6
     },
     {
       "timestamp": "2026-12-11T16:00",
-      "temperature_celsius": -0.1,
-      "wind_speed_ms": 11.95,
-      "wind_direction_deg": 135.0,
-      "solar_radiation_wm2": 126.0,
-      "direct_radiation_wm2": 215.2,
-      "diffuse_radiation_wm2": 82.5
+      "temperature_celsius": -0.5,
+      "wind_speed_ms": 6.77,
+      "wind_direction_deg": 121.0,
+      "solar_radiation_wm2": 137.0,
+      "direct_radiation_wm2": 261.9,
+      "diffuse_radiation_wm2": 84.0
     },
     {
       "timestamp": "2026-12-11T17:00",
-      "temperature_celsius": -0.4,
-      "wind_speed_ms": 12.66,
-      "wind_direction_deg": 136.0,
+      "temperature_celsius": -0.7,
+      "wind_speed_ms": 8.02,
+      "wind_direction_deg": 126.0,
       "solar_radiation_wm2": 70.0,
       "direct_radiation_wm2": 137.8,
       "diffuse_radiation_wm2": 52.6
     },
     {
       "timestamp": "2026-12-11T18:00",
-      "temperature_celsius": -0.7,
-      "wind_speed_ms": 13.3,
-      "wind_direction_deg": 137.0,
+      "temperature_celsius": -0.8,
+      "wind_speed_ms": 9.09,
+      "wind_direction_deg": 130.0,
       "solar_radiation_wm2": 24.0,
       "direct_radiation_wm2": 26.1,
       "diffuse_radiation_wm2": 22.2
     },
     {
       "timestamp": "2026-12-11T19:00",
-      "temperature_celsius": -0.9,
-      "wind_speed_ms": 13.66,
-      "wind_direction_deg": 137.0,
-      "solar_radiation_wm2": 3.0,
+      "temperature_celsius": -1.0,
+      "wind_speed_ms": 9.98,
+      "wind_direction_deg": 133.0,
+      "solar_radiation_wm2": 4.0,
       "direct_radiation_wm2": 0.0,
-      "diffuse_radiation_wm2": 3.0
+      "diffuse_radiation_wm2": 4.0
     },
     {
       "timestamp": "2026-12-11T20:00",
       "temperature_celsius": -1.1,
-      "wind_speed_ms": 13.8,
+      "wind_speed_ms": 10.75,
       "wind_direction_deg": 137.0,
       "solar_radiation_wm2": 0.0,
       "direct_radiation_wm2": 0.0,
@@ -852,29 +852,29 @@
     {
       "timestamp": "2026-12-11T21:00",
       "temperature_celsius": -1.2,
-      "wind_speed_ms": 13.93,
-      "wind_direction_deg": 136.0,
-      "solar_radiation_wm2": 2.0,
+      "wind_speed_ms": 11.34,
+      "wind_direction_deg": 139.0,
+      "solar_radiation_wm2": 0.0,
       "direct_radiation_wm2": 0.0,
-      "diffuse_radiation_wm2": 2.0
+      "diffuse_radiation_wm2": 0.0
     },
     {
       "timestamp": "2026-12-11T22:00",
       "temperature_celsius": -1.2,
-      "wind_speed_ms": 14.21,
-      "wind_direction_deg": 136.0,
-      "solar_radiation_wm2": 15.0,
-      "direct_radiation_wm2": 9.2,
-      "diffuse_radiation_wm2": 14.5
+      "wind_speed_ms": 11.77,
+      "wind_direction_deg": 139.0,
+      "solar_radiation_wm2": 6.0,
+      "direct_radiation_wm2": 0.0,
+      "diffuse_radiation_wm2": 6.0
     },
     {
       "timestamp": "2026-12-11T23:00",
-      "temperature_celsius": -1.1,
-      "wind_speed_ms": 14.42,
-      "wind_direction_deg": 135.0,
-      "solar_radiation_wm2": 46.0,
-      "direct_radiation_wm2": 74.8,
-      "diffuse_radiation_wm2": 38.5
+      "temperature_celsius": -1.2,
+      "wind_speed_ms": 11.98,
+      "wind_direction_deg": 139.0,
+      "solar_radiation_wm2": 23.0,
+      "direct_radiation_wm2": 3.1,
+      "diffuse_radiation_wm2": 22.7
     }
   ],
   "fallback_reason": null
